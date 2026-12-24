@@ -1,14 +1,14 @@
 # Team roles and contribution statement
 
 Each member owns one layer end to end: its code, its tests, its share of the README, and its part of the
-demo. The interfaces between layers live in `shared/`. Replace `Member N` with real names before submission.
+demo. The interfaces between layers live in `shared/`.
 
-| Member | Role | Folders | Hand-over note |
-|---|---|---|---|
-| 1 | RAG Pipeline Engineer | `ingestion/`, `docs/` | `ROLE_1_RAG_PIPELINE.md` |
-| 2 | Data and Tools Engineer | `data/`, `tools/` | `ROLE_2_DATA_AND_TOOLS.md` |
-| 3 | Orchestration and API Engineer (LangGraph + FastAPI) | `graph/`, `api/` | `ROLE_3_LANGGRAPH_AND_FASTAPI.md` |
-| 4 | Platform, UI and Evaluation Lead | `ui/`, `eval/`, `shared/`, Docker, CI | `ROLE_4_PLATFORM_UI_AND_EVALUATION.md` |
+| Member | Name | Role | Folders | Hand-over note |
+|---|---|---|---|---|
+| 1 | Siddharth Singh | RAG Pipeline Engineer | `ingestion/`, `docs/` | `ROLE_1_RAG_PIPELINE.md` |
+| 2 | 24kAKASH | Data and Tools Engineer | `data/`, `tools/` | `ROLE_2_DATA_AND_TOOLS.md` |
+| 3 | Piyush Parihar | Orchestration and API Engineer (LangGraph + FastAPI) | `graph/`, `api/` | `ROLE_3_LANGGRAPH_AND_FASTAPI.md` |
+| 4 | Vaibhav Gangwar | Platform, UI and Evaluation Lead | `ui/`, `eval/`, `shared/`, Docker, CI | `ROLE_4_PLATFORM_UI_AND_EVALUATION.md` |
 
 No file belongs to two members. `shared/schemas.py` is the one file all four review before it changes.
 
