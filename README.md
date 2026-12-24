@@ -15,6 +15,8 @@ This is a group project built by four members for the HCLTech Future Ready AI En
 | Akash Anand ([@24kAKASH](https://github.com/24kAKASH)) | Data and tools: `data/`, `tools/` |
 | Vaibhav Gangwar ([@vaibhav-2001](https://github.com/vaibhav-2001)) | Frontend (Streamlit UI), platform and evaluation: `ui/`, `eval/`, `shared/`, Docker |
 
+[See all contributors](https://github.com/Piyush180/Intelli-Student-Portal/graphs/contributors)
+
 ## Architecture
 
 ```mermaid
