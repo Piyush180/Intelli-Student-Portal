@@ -6,11 +6,14 @@ eligibility tools, live document ingestion, audit trails and a measured evaluati
 
 ## Team
 
-| Member | Name | Part |
-|---|---|---|
-| 2 | Akash Anand | Data and tools: `data/`, `tools/` |
-| 3 | Piyush Parihar | LangGraph workflow and FastAPI service: `graph/`, `api/`, `shared/security.py` |
-| 4 | Siddharth Singh | Platform, UI and evaluation: `ui/`, `eval/`, `shared/`, Docker |
+This is a group project built by four members for the HCLTech Future Ready AI Engineer Hackathon.
+
+| Name | Part |
+|---|---|
+| Siddharth Singh ([@siddharthSingh2003](https://github.com/siddharthSingh2003)) | RAG pipeline: `ingestion/`, `docs/` |
+| **Piyush Parihar** ([@Piyush180](https://github.com/Piyush180)) | LangGraph workflow and FastAPI service: `graph/`, `api/`, `shared/security.py` |
+| Akash Anand ([@24kAKASH](https://github.com/24kAKASH)) | Data and tools: `data/`, `tools/` |
+| Vaibhav Gangwar ([@vaibhav-2001](https://github.com/vaibhav-2001)) | Frontend (Streamlit UI), platform and evaluation: `ui/`, `eval/`, `shared/`, Docker |
 
 ## Architecture
 
@@ -152,20 +155,20 @@ real embedders to fill in the final numbers.
 
 ```
 ingestion/  loader, OCR, cleaning, chunking, embeddings, Chroma,
-            source register, Annex A precedence engine                (Member 1)
-docs/       source register, documents, sample corpus                 (Member 1)
-            audit_samples/: sample audit records                       (Siddharth Singh)
+            source register, Annex A precedence engine                (Siddharth Singh)
+docs/       source register, documents, sample corpus                 (Siddharth Singh)
+            audit_samples/: sample audit records                       (Vaibhav Gangwar)
 data/       Annex C schema, synthetic generator + prompts, validator,
             loader, edge-case spec                                     (Akash Anand)
 tools/      student tools, eligibility/what-if tools, rule registry,
             rule extractor, tool catalogue                             (Akash Anand)
 graph/      LangGraph workflow, safety, planner, templates, prompts    (Piyush Parihar)
 api/        FastAPI contract, login (JWT), audit store                 (Piyush Parihar)
-ui/         Streamlit                                                  (Siddharth Singh)
-eval/       evaluation set + harness + report                          (Siddharth Singh)
-shared/     config, Pydantic schemas, LLM client                       (Siddharth Singh; schemas agreed by all)
+ui/         Streamlit                                                  (Vaibhav Gangwar)
+eval/       evaluation set + harness + report                          (Vaibhav Gangwar)
+shared/     config, Pydantic schemas, LLM client                       (Vaibhav Gangwar; schemas agreed by all)
             security.py: password check and JWT                        (Piyush Parihar)
-tests/      one test file per layer, owned by that layer's member; conftest.py (Siddharth Singh)
+tests/      one test file per layer, owned by that layer's member; conftest.py (Vaibhav Gangwar)
 ```
 
 Each member's hand-over note is in the repository root: `ROLE_1_RAG_PIPELINE.md`,
