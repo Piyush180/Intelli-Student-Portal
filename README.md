@@ -4,6 +4,17 @@ HCLTech Future Ready AI Engineer Hackathon. An assistant that answers student qu
 university documents and student records, with citations, Annex A conflict resolution, deterministic
 eligibility tools, live document ingestion, audit trails and a measured evaluation.
 
+## Team
+
+This is a group project built by four members for the HCLTech Future Ready AI Engineer Hackathon.
+
+| Name | Part |
+|---|---|
+| Siddharth Singh ([@siddharthSingh2003](https://github.com/siddharthSingh2003)) | RAG pipeline: `ingestion/`, `docs/` |
+| **Piyush Parihar** ([@Piyush180](https://github.com/Piyush180)) | LangGraph workflow and FastAPI service: `graph/`, `api/`, `shared/security.py` |
+| Akash Anand ([@24kAKASH](https://github.com/24kAKASH)) | Data and tools: `data/`, `tools/` |
+| Vaibhav Gangwar ([@vaibhav-2001](https://github.com/vaibhav-2001)) | Frontend (Streamlit UI), platform and evaluation: `ui/`, `eval/`, `shared/`, Docker |
+
 ## Architecture
 
 ```mermaid
@@ -144,20 +155,20 @@ real embedders to fill in the final numbers.
 
 ```
 ingestion/  loader, OCR, cleaning, chunking, embeddings, Chroma,
-            source register, Annex A precedence engine                (Member 1)
-docs/       source register, documents, sample corpus                 (Member 1)
-            audit_samples/: sample audit records                       (Member 4)
+            source register, Annex A precedence engine                (Siddharth Singh)
+docs/       source register, documents, sample corpus                 (Siddharth Singh)
+            audit_samples/: sample audit records                       (Vaibhav Gangwar)
 data/       Annex C schema, synthetic generator + prompts, validator,
-            loader, edge-case spec                                     (Member 2)
+            loader, edge-case spec                                     (Akash Anand)
 tools/      student tools, eligibility/what-if tools, rule registry,
-            rule extractor, tool catalogue                             (Member 2)
-graph/      LangGraph workflow, safety, planner, templates, prompts    (Member 3)
-api/        FastAPI contract, login (JWT), audit store                 (Member 3)
-ui/         Streamlit                                                  (Member 4)
-eval/       evaluation set + harness + report                          (Member 4)
-shared/     config, Pydantic schemas, LLM client                       (Member 4; schemas agreed by all)
-            security.py: password check and JWT                        (Member 3)
-tests/      one test file per layer, owned by that layer's member; conftest.py (Member 4)
+            rule extractor, tool catalogue                             (Akash Anand)
+graph/      LangGraph workflow, safety, planner, templates, prompts    (Piyush Parihar)
+api/        FastAPI contract, login (JWT), audit store                 (Piyush Parihar)
+ui/         Streamlit                                                  (Vaibhav Gangwar)
+eval/       evaluation set + harness + report                          (Vaibhav Gangwar)
+shared/     config, Pydantic schemas, LLM client                       (Vaibhav Gangwar; schemas agreed by all)
+            security.py: password check and JWT                        (Piyush Parihar)
+tests/      one test file per layer, owned by that layer's member; conftest.py (Vaibhav Gangwar)
 ```
 
 Each member's hand-over note is in the repository root: `ROLE_1_RAG_PIPELINE.md`,
